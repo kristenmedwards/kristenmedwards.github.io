@@ -1,7 +1,7 @@
 {%- assign p = include.project -%}
 {%- if p.figure %}
 <article class="grid work {{ include.class }}">
-<figure class="plate"><img src="{{ '/assets/img/figures/' | append: p.figure | relative_url | replace: 'figures/../', '' }}" width="{{ p.width }}" height="{{ p.height }}"{% unless include.eager %} loading="lazy"{% endunless %} alt="{{ p.alt }}"><figcaption>{{ p.caption }}</figcaption></figure>
+<figure class="plate"><img src="{{ '/assets/img/figures/' | append: p.figure | relative_url | replace: 'figures/../', '' }}" width="{{ p.width }}" height="{{ p.height }}"{% unless include.eager %} loading="lazy"{% endunless %} alt="{{ p.alt }}"><figcaption>{{ p.caption }}{% if p.zoom %} <a href="{{ '/assets/img/figures/' | append: p.figure | relative_url }}">View full size</a>{% endif %}</figcaption></figure>
 <div class="txt"><ul class="meta"><li>{{ p.venue }}</li><li>{{ p.year }}</li></ul><h3><a href="{{ p.url }}">{{ p.title }}</a></h3><p>{{ p.summary }}</p>{% if include.full and p.detail %}<p>{{ p.detail }}</p>{% endif %}<p class="by">{% include author.html authors=p.authors %}</p></div>
 {%- if include.full and p.figure2 %}
 <figure class="plate second"><img src="{{ '/assets/img/figures/' | append: p.figure2 | relative_url }}" width="{{ p.width2 }}" height="{{ p.height2 }}" loading="lazy" alt="{{ p.alt2 }}"><figcaption>{{ p.caption2 }}</figcaption></figure>

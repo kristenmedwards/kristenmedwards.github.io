@@ -1,6 +1,7 @@
 # Research projects shown on the Research page, grouped by area.
 # featured: true also shows the project on the home page (the first three are used).
-# figure files go in assets/img/figures/. layout: wide gives the figure the full width.
+# figure files go in assets/img/figures/. layout: wide gives the figure the full width. zoom: true adds a full-size link.
+# home_wide: true gives the figure the full width on the home page too.
 
 - area: Agentic AI in Engineering and Manufacturing
   id: agentic-ai
@@ -12,11 +13,14 @@
       authors: "Kristen M. Edwards, Maxwell Bauer, Claire Jacquillat, A. John Hart, Faez Ahmed"
       summary: "A qualitative state-of-practice study based on 33 interviews with large enterprises, small and medium firms, AI developers, and CAD, CAM and CAE vendors."
       detail: "The interviews point to near-term gains in structured, repetitive work and data-intensive synthesis. Adoption is limited less by model capability than by fragmented data, security and regulatory requirements, and legacy tools without programmatic access."
-      figure: data-sources.png
-      width: 1167
-      height: 893
-      alt: "Diagram of engineering data spread across CAD, simulation, PLM, ERP, spreadsheets, email, local drives and air-gapped servers"
-      caption: "Sources of data in engineering and manufacturing workflows."
+      figure: agentic-ai-overview.png
+      width: 1260
+      height: 641
+      alt: "Overview of the study in three parts. Inputs: 33 interviews across 28 companies, grouped as large enterprises, small and medium firms, AI developers, and CAD, CAM and CAE vendors. Tasks for agentic AI: from assistive, well-defined tasks through process orchestration to autonomous high-stakes tasks, with technical and organizational barriers to adoption. Requirements: human-in-the-loop, explainability and verification, security and privacy, and tool integration with physical reasoning."
+      caption: "Overview of the study: the groups interviewed, the task landscape, barriers to adoption and core requirements."
+      zoom: true
+      layout: wide
+      home_wide: true
       featured: true
       order: 3
 
