@@ -1,0 +1,21 @@
+---
+layout: default
+title: Publications
+heading: Publications
+permalink: /publications/
+description: Journal articles, conference papers, reports and thesis by Kristen M. Edwards.
+---
+{%- assign papers = site.data.publications | where: "type", "paper" %}
+{%- assign reports = site.data.publications | where: "type", "report" %}
+{%- assign theses = site.data.publications | where: "type", "thesis" %}
+<section class="wrap list"><h2 class="sub">Papers</h2>
+{% include publications.html items=papers %}
+<h2 class="sub">Reports</h2>
+{% include publications.html items=reports %}
+<h2 class="sub">Thesis</h2>
+{% include publications.html items=theses %}
+<p class="note mono">* Equal contribution. Full list on <a href="{{ site.scholar | escape }}">Google Scholar</a>.</p>
+</section>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{% for p in site.data.publications %}{% assign names = p.authors | remove: "*" | remove: ", et al." | split: ", " %}{"@type":"{% if p.type == 'thesis' %}Thesis{% elsif p.type == 'report' %}Report{% else %}ScholarlyArticle{% endif %}","headline":{{ p.title | jsonify }},"url":{{ p.url | jsonify }},"datePublished":"{{ p.year }}","isPartOf":{"@type":"CreativeWork","name":{{ p.venue | jsonify }}},"author":[{% for a in names %}{"@type":"Person","name":{{ a | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]}{% unless forloop.last %},{% endunless %}{% endfor %}]}
+</script>

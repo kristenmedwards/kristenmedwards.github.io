@@ -1,0 +1,17 @@
+---
+layout: default
+title: Industry & Advisory
+heading: Industry & Advisory
+permalink: /industry/
+description: Work by Kristen M. Edwards on the evaluation and adoption of AI in engineering and manufacturing.
+---
+<section class="wrap grid split lead"><div><p>From June 2025 to March 2026 I led an MIT Initiative for New Manufacturing study of how AI and agentic systems are used in engineering and manufacturing. We interviewed 33 people at 28 companies.</p><p>For professional inquiries, write to <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p></div>
+<div><h2 class="sub">Areas of work</h2><ul class="lines"><li>AI strategy for engineering and manufacturing</li><li>Technical assessment and evaluation of AI systems</li><li>Industrial AI adoption</li><li>Executive and technical education</li><li>Applied research collaborations</li></ul></div></section>
+<div class="wrap grid opener">
+{% include photo.html file="factory-visit.jpg" w=1536 h=1420 class="a" alt="Kristen M. Edwards taking notes while a manufacturing specialist explains a machine" caption="Factory visit" %}
+{% include photo.html file="shop-floor.jpg" w=1536 h=1340 class="b" alt="Electronics assembly benches on a factory floor" caption="Electronics assembly, May 2025" %}
+</div>
+<section class="wrap"><div class="head"><h2>Related work</h2></div>
+{%- assign rel = site.data.publications | where: "industry", true %}
+{% include publications.html items=rel %}
+</section>

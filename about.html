@@ -1,0 +1,20 @@
+---
+layout: default
+title: About
+heading: About
+permalink: /about/
+description: Biography, education and experience of Kristen M. Edwards, mechanical engineering researcher at MIT.
+---
+<div class="wrap grid bioline">
+{% include photo.html file="portrait.jpg" w=1200 h=1489 color=true class="p" alt="Portrait of Kristen M. Edwards in front of stone columns" %}
+<div class="bio">
+<p>I am a mechanical engineering researcher in MIT’s DeCoDE Lab. My research combines machine learning, computer vision and design theory to evaluate and generate product concepts, with work on vision-language models, AI-based design evaluation, generative design and agentic AI in manufacturing.</p>
+<p>I defended my PhD thesis, <i>Multimodal Artificial Intelligence for Design Exploration and Evaluation at Scale</i>, in August 2026. The degree will be formally conferred in February 2027. My doctoral work was supported by the NSF Graduate Research Fellowship, the Ida M. Green Fellowship and the GEM Fellowship.</p>
+<p>I have also applied machine learning at the Johns Hopkins Applied Physics Laboratory and the National Renewable Energy Laboratory, and worked on energy systems at the U.S. Department of Energy. I have presented at conferences including ASME IDETC-CIE, CDFAM, AI4EM and the Design Society’s DESIGN.</p>
+</div></div>
+<section class="wrap"><div class="head"><h2>Education</h2></div>{% include rows.html items=site.data.about.education %}</section>
+<section class="wrap"><div class="grid pair top0">
+{% include photo.html file="blackboard.jpg" w=1600 h=1199 alt="Kristen M. Edwards writing equations on a lecture-hall blackboard at MIT" caption="MIT, 2023" %}
+{% include photo.html file="department-of-energy-2018.jpg" w=1362 h=1500 alt="Kristen M. Edwards beside the seal of the U.S. Department of Energy" caption="U.S. Department of Energy, 2018" %}
+</div></section>
+<section class="wrap"><div class="head"><h2>Research and experience</h2></div>{% include rows.html items=site.data.about.experience %}</section>

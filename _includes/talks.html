@@ -1,0 +1,5 @@
+<ol class="index dated">
+{%- for i in include.items %}
+  <li><span class="n mono">{{ i.date }}</span><div class="t">{{ i.title | escape }}</div><p class="v mono">{% if i.role %}{{ i.role }}. {% endif %}{{ i.event | escape }}{% if i.place %}, {{ i.place }}{% endif %}{% for l in i.links %}{% if forloop.first %}<br>{% else %}, {% endif %}<a href="{{ l.url }}">{{ l.label }}<span class="sr">: {{ i.event | escape }}, {{ i.date }}</span></a>{% endfor %}</p></li>
+{%- endfor %}
+</ol>

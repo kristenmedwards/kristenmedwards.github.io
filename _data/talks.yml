@@ -1,0 +1,142 @@
+# Talks, panels and teaching, newest first. Copy a block, paste it in date order and edit it.
+# kind:  talk, panel, conference or teaching. A heading appears once its kind has an entry.
+# upcoming: true lists the entry under Upcoming. Delete that line after the event.
+# links: optional (recording, slides, event page)
+
+- title: "Multimodal AI in Engineering Design & Manufacturing"
+  event: "AI & Robotics Hackathon"
+  role: Speaker and mentor
+  place: Bangkok
+  date: December 2026
+  kind: talk
+  links:
+    - {label: Event, url: "https://www.media.mit.edu/events/ai-robotics-hackathon-bangkok-2026/"}
+
+- title: "Reenvisioning Prototype Design"
+  event: "Advanced Prototype Engineering Technology Symposium (APETS), MIT Lincoln Laboratory"
+  role: Panelist
+  place: Lexington, Massachusetts
+  date: October 2026
+  kind: panel
+  links:
+    - {label: Event, url: "https://www.ll.mit.edu/conferences-events/2026/10/advanced-prototype-engineering-technology-symposium-apets-2026"}
+
+- title: "The Founder’s Journey from Early to Experienced Entrepreneur"
+  event: "Research Showcase, MIT Manufacturing Week"
+  role: Panelist
+  place: MIT, Cambridge
+  date: May 2026
+  kind: panel
+
+- title: "Industrial Tech"
+  event: "34th Annual Technology Conference, Harvard Business School"
+  role: Panelist
+  place: Boston
+  date: February 2026
+  kind: panel
+  links:
+    - {label: Event, url: "https://www.techclubhbs.com/2026-conference"}
+
+- title: "Multimodal AI in Design Evaluation: Statistical Perspectives on Reaching Expert-Level Equivalence"
+  event: MIT Media Lab Immersion Session
+  role: Speaker
+  place: "Bangkok Bank Head Office, Bangkok"
+  date: December 2025
+  kind: talk
+  links:
+    - {label: Event, url: "https://www.media.mit.edu/events/media-lab-immersion-bangkok/"}
+
+- title: "Multimodal AI in Design Evaluation: Statistical Perspectives on Reaching Expert-Level Equivalence"
+  event: MIT Media Lab Immersion Session
+  role: Speaker
+  place: Tokyo
+  date: December 2025
+  kind: talk
+  links:
+    - {label: Event, url: "https://www.media.mit.edu/events/media-lab-immersion-session-tokyo-december/"}
+
+- title: "From Data to Design: Challenges and Opportunities across Industry and Academia"
+  event: ASME IDETC-CIE workshop
+  role: Panel moderator
+  place: Anaheim
+  date: August 2025
+  kind: panel
+  links:
+    - {label: Event, url: "https://decode.mit.edu/D2D-IDETC25/"}
+
+- title: "AI Judges in Design: Statistical Perspectives on Achieving Human Expert Equivalence With Vision-Language Models"
+  event: ASME IDETC-CIE
+  place: Anaheim
+  date: August 2025
+  kind: conference
+
+- title: "AI Judges in Design: Statistical Perspectives on Achieving Human Expert Equivalence With Vision-Language Models"
+  event: CDFAM Computational Design Symposium
+  role: Speaker
+  place: Amsterdam
+  date: July 2025
+  kind: talk
+  links:
+    - {label: Recording, url: "https://www.youtube.com/watch?v=01zEUHUxXLM"}
+
+- title: "From Data to Design: Challenges and Opportunities across Industry and Academia"
+  event: ASME IDETC-CIE workshop
+  role: Panel moderator
+  place: "Washington, DC"
+  date: August 2024
+  kind: panel
+  links:
+    - {label: Event, url: "https://decode.mit.edu/D2D-IDETC24/"}
+
+- title: "From Concept to Manufacturing: Evaluating Vision-Language Models for Engineering Design"
+  event: CDFAM Computational Design Symposium
+  role: Speaker
+  place: Berlin
+  date: May 2024
+  kind: talk
+  links:
+    - {label: Recording, url: "https://www.youtube.com/watch?v=WL2fqiK7zlE"}
+
+- title: "AI at Scale: Opportunities and Roadblocks"
+  event: AI for Engineering and Manufacturing (AI4EM)
+  role: Invited speaker and panel moderator
+  place: Berlin
+  date: May 2024
+  kind: panel
+
+- title: "Artificial Intelligence and Machine Learning in Evidence Synthesis and Evidence Generation in Food and Nutrition: A Meeting of Experts"
+  event: National Academies of Sciences, Engineering, and Medicine
+  role: Invited speaker
+  place: "Washington, DC"
+  date: February 2024
+  kind: talk
+  links:
+    - {label: Event, url: "https://www.nationalacademies.org/projects/HMD-FNB-23-07/event/42454"}
+
+- title: "AI-Accelerated Design of Evidence Synthesis for Global Development"
+  event: ASME IDETC-CIE
+  place: Boston
+  date: August 2023
+  kind: conference
+
+- title: "If a Picture Is Worth 1000 Words, Is a Word Worth 1000 Features for Design Metric Estimation?"
+  event: ASME IDETC-CIE
+  place: Online
+  date: August 2021
+  kind: conference
+
+- title: "Design Form and Function Prediction From a Single Image"
+  event: ASME IDETC-CIE
+  place: Online
+  date: August 2021
+  kind: conference
+
+- title: "Guest lecturer, ENME 744 Additive Manufacturing"
+  event: University of Maryland
+  date: Fall 2018
+  kind: teaching
+
+- title: "Guest lecturer, ENME 201 Careers in Mechanical Engineering"
+  event: University of Maryland
+  date: Fall 2018
+  kind: teaching

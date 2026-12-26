@@ -1,0 +1,4 @@
+{%- assign out = include.authors -%}
+{%- assign names = "Kristen Marie Edwards*|Kristen Marie Edwards|Kristen M. Edwards*|Kristen M. Edwards|Kristen Edwards" | split: "|" -%}
+{%- for n in names -%}{%- if out contains n -%}{%- assign b = "<b>" | append: n | append: "</b>" -%}{%- assign out = out | replace: n, b -%}{%- break -%}{%- endif -%}{%- endfor -%}
+{{ out }}

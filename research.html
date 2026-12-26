@@ -1,0 +1,17 @@
+---
+layout: default
+title: Research
+heading: Research
+permalink: /research/
+description: Research projects by Kristen M. Edwards in multimodal AI, design evaluation, generative design and agentic AI for engineering and manufacturing.
+---
+<div class="wrap grid intro"><p>I defended my doctoral thesis, <i>Multimodal Artificial Intelligence for Design Exploration and Evaluation at Scale</i>, at MIT in August 2026.</p>
+<ol class="mono areas">{% for a in site.data.projects %}<li><a href="#{{ a.id }}">{{ a.area }}</a></li>{% endfor %}</ol></div>
+{% for a in site.data.projects %}
+<section class="wrap area" id="{{ a.id }}"><div class="head"><h2>{{ a.area }}</h2></div>
+{%- assign m = forloop.index0 | modulo: 2 %}
+{%- for p in a.projects %}{% if p.layout == "wide" %}{% assign c = "wide" %}{% elsif p.layout == "small" %}{% assign c = "small" %}{% elsif m == 0 %}{% assign c = "w1" %}{% else %}{% assign c = "w4" %}{% endif %}
+{% include project.html project=p class=c full=true %}
+{%- endfor %}
+</section>
+{% endfor %}

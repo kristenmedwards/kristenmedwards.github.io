@@ -1,0 +1,1 @@
+<figure class="{% unless include.color %}bw {% endunless %}{{ include.class }}"><img src="{{ '/assets/img/photos/' | append: include.file | relative_url }}" width="{{ include.w }}" height="{{ include.h }}" loading="lazy" alt="{{ include.alt }}">{% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}</figure>

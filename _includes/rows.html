@@ -1,0 +1,6 @@
+{%- comment -%} A ruled, dated list. Pass items with date, title, url (optional) and source. {%- endcomment -%}
+<ol class="index dated">
+{%- for i in include.items %}
+  <li><span class="n mono">{{ i.date }}</span><div class="t">{% if i.url %}<a href="{{ i.url }}">{{ i.title }}</a>{% else %}{{ i.title }}{% endif %}</div><p class="v mono">{{ i.source }}</p></li>
+{%- endfor %}
+</ol>

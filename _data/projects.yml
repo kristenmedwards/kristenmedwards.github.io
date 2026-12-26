@@ -1,0 +1,121 @@
+# Research projects shown on the Research page, grouped by area.
+# featured: true also shows the project on the home page (the first three are used).
+# figure files go in assets/img/figures/. layout: wide gives the figure the full width.
+
+- area: Agentic AI in Engineering and Manufacturing
+  id: agentic-ai
+  projects:
+    - title: "Agentic AI in Engineering and Manufacturing: Industry Perspectives on Utility, Adoption, Challenges, and Opportunities"
+      url: https://arxiv.org/abs/2604.09633
+      venue: MIT Initiative for New Manufacturing
+      year: 2026
+      authors: "Kristen M. Edwards, Maxwell Bauer, Claire Jacquillat, A. John Hart, Faez Ahmed"
+      summary: "A qualitative state-of-practice study based on 33 interviews with large enterprises, small and medium firms, AI developers, and CAD, CAM and CAE vendors."
+      detail: "The interviews point to near-term gains in structured, repetitive work and data-intensive synthesis. Adoption is limited less by model capability than by fragmented data, security and regulatory requirements, and legacy tools without programmatic access."
+      figure: data-sources.png
+      width: 1167
+      height: 893
+      alt: "Diagram of engineering data spread across CAD, simulation, PLM, ERP, spreadsheets, email, local drives and air-gapped servers"
+      caption: "Sources of data in engineering and manufacturing workflows."
+      featured: true
+      order: 3
+
+- area: AI-Based Design Evaluation
+  id: design-evaluation
+  projects:
+    - title: "AI Judges in Design: Toward Expert-Equivalent Design Evaluations With Vision-Language Models and In-Context Learning"
+      url: https://doi.org/10.1115/1.4071835
+      venue: Journal of Mechanical Design
+      year: 2026
+      authors: "Kristen M. Edwards, Farnaz Tehranchi, Scarlett R. Miller, Faez Ahmed"
+      summary: "A statistical framework for testing whether a vision-language model rates early-stage design sketches as human experts do."
+      detail: "The AI judges learn from a small set of expert-rated examples given in the prompt. Their ratings are compared with those of experts and trained novices on uniqueness, creativity, usefulness and drawing quality."
+      figure: ai-judges-workflow.png
+      width: 1800
+      height: 497
+      alt: "Workflow in which expert-rated designs and a query design are given to a vision-language model, which returns a rating"
+      caption: "The in-context learning workflow used to develop the AI judges."
+      layout: wide
+
+- area: Multimodal AI for Engineering Design
+  id: multimodal-ai
+  projects:
+    - title: "From Concept to Manufacturing: Evaluating Vision-Language Models for Engineering Design"
+      url: https://doi.org/10.1007/s10462-025-11290-y
+      venue: Artificial Intelligence Review
+      year: 2025
+      authors: "Cyril Picard*, Kristen M. Edwards*, Anna C. Doris, Brandon Man, Giorgio Giannone, Md Ferdous Alam, Faez Ahmed"
+      summary: "An evaluation of GPT-4V and LLaVA 1.6 34B on conceptual design, detailed design, manufacturing and inspection, and engineering education tasks, with benchmark datasets of more than 1,000 queries."
+      figure: overhang-design.png
+      width: 1380
+      height: 826
+      alt: "CAD model of a wedge-shaped part with a 31 degree overhang, dimensioned 80 by 60 by 50 millimetres"
+      caption: "A design from the manufacturability assessment set. The 31° overhang breaks a support rule for fused deposition modeling."
+      figure2: cad-generation.png
+      width2: 1413
+      height2: 1542
+      alt2: "Grid of CAD parts generated over five iterations in six experiments, each with a score out of six"
+      caption2: "CAD generated over five iterations. Experiments 1 to 3 use CadQuery and 7 to 9 use OpenSCAD."
+      featured: true
+      order: 1
+    - title: "If a Picture Is Worth 1000 Words, Is a Word Worth 1000 Features for Design Metric Estimation?"
+      url: https://doi.org/10.1115/1.4053130
+      venue: Journal of Mechanical Design
+      year: 2022
+      authors: "Kristen M. Edwards, Aoran Peng, Scarlett R. Miller, Faez Ahmed"
+    - title: "Design Form and Function Prediction From a Single Image"
+      url: https://doi.org/10.1115/DETC2021-71853
+      venue: ASME IDETC-CIE
+      year: 2021
+      authors: "Kristen M. Edwards, Vaishnavi Addala, Faez Ahmed"
+
+- area: Generative AI and 3D Design
+  id: generative-ai
+  projects:
+    - title: "Sketch2Prototype: Rapid Conceptual Design Exploration and Prototyping with Generative AI"
+      url: https://doi.org/10.1017/pds.2024.201
+      venue: Proceedings of the Design Society
+      year: 2024
+      authors: "Kristen M. Edwards*, Brandon Man*, Faez Ahmed"
+      summary: "A framework that turns a hand-drawn sketch into text, 2D images and 3D prototypes, using text as the intermediate step."
+      detail: "In the study, going through text gave more diverse and manufacturable 3D models than direct sketch-to-3D baselines."
+      figure: sketch2prototype-exploration.png
+      width: 1800
+      height: 777
+      alt: "One phone-stand sketch leads to a text description, three generated images and three 3D-printed prototypes"
+      caption: "One sketch, three fabricated looks-like prototypes."
+      layout: wide
+      featured: true
+      order: 2
+
+- area: AI for Evidence Synthesis
+  id: evidence-synthesis
+  projects:
+    - title: "ADVISE: Accelerating the Creation of Evidence Syntheses for Global Development Using Natural Language Processing-Supported Human-Artificial Intelligence Collaboration"
+      url: https://doi.org/10.1115/1.4064245
+      venue: Journal of Mechanical Design
+      year: 2024
+      authors: "Kristen M. Edwards*, Binyang Song*, Jaron Porciello, Mark Engelbert, Carolyn Huang, Faez Ahmed"
+      summary: "A language-model agent that works with a human team to screen research papers for evidence gap maps."
+      detail: "In the 2023 conference study, the agent with active learning reduced human screening effort by 78.3% when identifying 80% of the relevant documents, compared with no AI assistance."
+      figure: evidence-gap-map.png
+      width: 1027
+      height: 889
+      alt: "Part of an evidence gap map showing two interventions against four outcomes, with a gap under profit"
+      caption: "Part of an evidence gap map, with two interventions and four outcomes."
+
+- area: Additive Manufacturing and Soft Robotics
+  id: soft-robotics
+  projects:
+    - title: "Fully 3D-Printed Soft Robots with Integrated Fluidic Circuitry"
+      url: https://www.science.org/doi/10.1126/sciadv.abe5257
+      venue: Science Advances
+      year: 2021
+      authors: "Joshua D. Hubbard, Ruben Acevedo, Kristen M. Edwards, Abdullah T. Alsharhan, Ziteng Wen, Jennifer Landry, Kejin Wang, Saul Schaffer, Ryan D. Sochol"
+      summary: "Soft robots printed in one piece with their fluidic circuits. The work appeared on the cover of Science Advances."
+      figure: ../photos/science-advances-cover.jpg
+      width: 900
+      height: 1160
+      alt: "Cover of Science Advances, 16 July 2021, showing the 3D-printed soft robotic device"
+      caption: "Science Advances, 16 July 2021."
+      layout: small

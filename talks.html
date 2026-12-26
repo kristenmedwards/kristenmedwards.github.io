@@ -1,0 +1,29 @@
+---
+layout: default
+title: Talks & Teaching
+heading: Talks & Teaching
+permalink: /talks/
+description: Invited talks, panels and conference presentations by Kristen M. Edwards.
+---
+{%- assign upcoming = site.data.talks | where: "upcoming", true %}
+{%- assign past = site.data.talks | where_exp: "t", "t.upcoming != true" %}
+{%- assign talks = past | where: "kind", "talk" %}
+{%- assign panels = past | where: "kind", "panel" %}
+{%- assign conf = past | where: "kind", "conference" %}
+{%- assign teaching = past | where: "kind", "teaching" %}
+<div class="wrap grid opener">
+{% include photo.html file="bangkok-stage-2026.jpg" w=1512 h=1460 class="a" alt="Kristen M. Edwards on stage beside a slide titled AI for Scaling Design Evaluation" caption="Bangkok, December 2026" %}
+{% include photo.html file="cdfam-berlin-2024.jpg" w=1280 h=960 class="b" alt="Kristen M. Edwards speaking at the CDFAM Berlin lectern" caption="CDFAM, Berlin, May 2024" %}
+</div>
+{% if upcoming.size > 0 %}<section class="wrap"><div class="head"><h2>Upcoming</h2></div>{% include talks.html items=upcoming %}</section>{% endif %}
+<section class="wrap"><div class="head"><h2>Talks</h2></div>{% include talks.html items=talks %}
+<div class="grid pair">
+{% include photo.html file="bangkok-2026.jpg" w=1600 h=894 alt="Kristen M. Edwards on stage in front of a slide titled Multimodal AI in Engineering Design and Manufacturing" caption="Bangkok, December 2026" %}
+{% include photo.html file="national-academies-2024.jpg" w=1200 h=1682 alt="Kristen M. Edwards beside a National Academies lectern" caption="National Academies, Washington, DC, February 2024" %}
+</div></section>
+<section class="wrap"><div class="head"><h2>Panels</h2></div>{% include talks.html items=panels %}
+<div class="grid pair flip">
+{% include photo.html file="idetc-2024-panel.jpg" w=1600 h=1079 alt="Kristen M. Edwards standing with four panelists behind a panel table" caption="ASME IDETC-CIE, Washington, DC, August 2024" %}
+</div></section>
+<section class="wrap"><div class="head"><h2>Conference presentations</h2></div>{% include talks.html items=conf %}</section>
+{% if teaching.size > 0 %}<section class="wrap"><div class="head"><h2>Teaching</h2></div>{% include talks.html items=teaching %}</section>{% endif %}

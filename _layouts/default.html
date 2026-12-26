@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{%- assign desc = page.description | default: site.description %}
+<title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ desc | escape }}">
+<link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+<meta property="og:type" content="{% if page.url == '/' %}profile{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.title }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/img/share.jpg' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preload" href="{{ '/assets/fonts/newsreader.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+{%- if page.url == '/' %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":{{ site.title | jsonify }},"url":{{ '/' | absolute_url | jsonify }},"image":{{ '/assets/img/photos/headshot.jpg' | absolute_url | jsonify }},"email":{{ site.email | jsonify }},"affiliation":{"@type":"CollegeOrUniversity","name":"Massachusetts Institute of Technology"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Maryland"}],"knowsAbout":["Multimodal artificial intelligence","Engineering design","Manufacturing","Vision-language models","Agentic AI"],"sameAs":[{{ site.scholar | jsonify }},{{ site.linkedin | jsonify }}]}
+</script>
+{%- endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top{% unless page.url == '/' %} inner{% endunless %}">
+{%- unless page.url == '/' %}<a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% endunless %}
+<nav class="wide" aria-label="Main">{% include nav.html %}</nav>
+<details class="menu"><summary class="mono"><span>Menu</span></summary><nav aria-label="Main, small screens">{% include nav.html %}</nav></details>
+</header>
+<main id="main">
+{%- if page.heading %}<div class="wrap title"><h1>{{ page.heading | escape }}</h1></div>{% endif %}
+{{ content }}
+</main>
+<footer class="wrap"><div class="foot mono"><a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>{% include profiles.html %}</div></footer>
+</body>
+</html>

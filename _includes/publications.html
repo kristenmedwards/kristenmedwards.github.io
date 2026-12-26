@@ -1,0 +1,6 @@
+<ol class="index">
+{%- for p in include.items %}
+  <li><span class="n mono">{{ p.year }}</span><div class="t"><a href="{{ p.url }}">{{ p.title }}</a><span class="by">{% include author.html authors=p.authors %}</span></div>
+  <div class="v mono"><p>{% if p.journal %}<i>{{ p.venue }}</i>{% else %}{{ p.venue }}{% endif %}{% if p.details %}, {{ p.details }}{% endif %}</p>{% if p.note %}<p class="nt">{{ p.note }}</p>{% endif %}{% if p.links %}<p>{% for l in p.links %}{% unless forloop.first %}, {% endunless %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}</div></li>
+{%- endfor %}
+</ol>

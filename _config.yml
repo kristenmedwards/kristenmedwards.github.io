@@ -1,0 +1,19 @@
+# Site settings. GitHub Pages reads this file and builds the site by itself.
+title: Kristen M. Edwards
+description: Kristen M. Edwards researches multimodal artificial intelligence for engineering design and manufacturing at MIT.
+url: https://kristenmedwards.github.io
+baseurl: ""
+
+email: kme@mit.edu
+scholar: https://scholar.google.com/citations?user=W1wGevAAAAAJ&hl=en
+linkedin: https://www.linkedin.com/in/kristenmedwards
+cv: ""   # Path of a public CV, for example /assets/cv.pdf. While empty, no CV link is shown.
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

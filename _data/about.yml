@@ -1,0 +1,13 @@
+# Lists on the About page, newest first.
+education:
+  - {date: 2027 (expected), title: "PhD, Mechanical Engineering", source: "Massachusetts Institute of Technology. Defended August 2026"}
+  - {date: "2022", title: "MS, Mechanical Engineering", source: Massachusetts Institute of Technology}
+  - {date: "2020", title: "BS, Mechanical Engineering, summa cum laude", source: University of Maryland}
+experience:
+  - {date: 2020 to present, title: "Graduate Researcher", source: "DeCoDE Lab, MIT"}
+  - {date: 2025 to 2026, title: "Research Lead", source: MIT Initiative for New Manufacturing}
+  - {date: "2022", title: "Machine Learning Intern", source: Johns Hopkins University Applied Physics Laboratory}
+  - {date: "2020", title: "Machine Learning Intern", source: National Renewable Energy Laboratory}
+  - {date: "2019", title: "Undergraduate Researcher", source: "Anderson Lab, Cornell University"}
+  - {date: 2018 to 2020, title: "Undergraduate Researcher", source: "Bioinspired Advanced Manufacturing Lab, University of Maryland"}
+  - {date: "2018", title: "Advanced Energy Systems Intern", source: U.S. Department of Energy}

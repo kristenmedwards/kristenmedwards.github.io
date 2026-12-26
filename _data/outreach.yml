@@ -1,0 +1,11 @@
+# Lists on the Community Outreach page, newest first.
+volunteering:
+  - {date: "", title: "English tutor for MIT staff", source: MIT ESL}
+  - {date: "2018, 2019", title: "Noche de Ciencias, organized and led", source: "SHPE, University of Maryland. Bilingual presentations on college applications and financial aid for local families"}
+  - {date: 2017 to 2018, title: "Service Chair, Theta Tau", source: "University of Maryland. Food drives, campus clean-ups, and a week building houses with Habitat for Humanity in Flagler Beach, Florida"}
+  - {date: 2016 to 2017, title: "Head of Operations and Maintenance, Engineers Without Borders", source: "University of Maryland. Designed a water treatment system for a secondary school in Suma Ahenkro, Ghana"}
+service:
+  - {date: 2020 to 2024, title: "Executive Board Member and Social Chair, MEGAWomen", source: "Graduate Association of Women in Mechanical Engineering, MIT"}
+  - {date: 2019 to 2020, title: "Women in Engineering Student Advisory Board", source: University of Maryland}
+  - {date: 2019 to 2020, title: "Student Representative, Undergraduate Committee", source: "Mechanical Engineering, University of Maryland"}
+  - {date: 2018 to 2020, title: "Vice President of External Affairs, SHPE", source: "Society of Hispanic Professional Engineers, University of Maryland"}

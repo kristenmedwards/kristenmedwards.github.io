@@ -1,0 +1,163 @@
+# Publications, newest first. Copy a block, paste it in date order and edit it.
+# type:    paper, report or thesis
+# authors: exactly as published. Your name is emphasised automatically. Put * after equal contributors.
+# industry: true also lists it on the Industry & Advisory page
+# links:   optional extra links (arXiv, code, dataset, project)
+
+- title: "Toward a Roadmap for Climate-Relevant Robotics Research"
+  url: https://doi.org/10.1108/ftrob-08-2025-0088
+  authors: "Alan Papalia, Charles Dawson, Laurentiu L. Anton, Norhan Magdy Bayomi, Bianca Champenois, Jung-Hoon Cho, Levi Cai, Joseph DelPreto, Kristen Edwards, et al."
+  venue: "Foundations and Trends in Robotics"
+  journal: true
+  details: "vol. 13, no. 5, pp. 441–719"
+  year: 2026
+  type: paper
+  links:
+    - {label: arXiv, url: "https://arxiv.org/abs/2507.11623"}
+
+- title: "AI Judges in Design: Toward Expert-Equivalent Design Evaluations With Vision-Language Models and In-Context Learning"
+  url: https://doi.org/10.1115/1.4071835
+  industry: true
+  authors: "Kristen M. Edwards, Farnaz Tehranchi, Scarlett R. Miller, Faez Ahmed"
+  venue: "Journal of Mechanical Design"
+  journal: true
+  details: "vol. 148, no. 7, 071704"
+  year: 2026
+  type: paper
+  links:
+    - {label: arXiv version, url: "https://arxiv.org/abs/2504.00938"}
+
+- title: "Agentic AI in Engineering and Manufacturing: Industry Perspectives on Utility, Adoption, Challenges, and Opportunities"
+  url: https://arxiv.org/abs/2604.09633
+  industry: true
+  authors: "Kristen M. Edwards, Maxwell Bauer, Claire Jacquillat, A. John Hart, Faez Ahmed"
+  venue: "MIT INM White Paper Series"
+  year: 2026
+  type: paper
+  note: "Cited in testimony before the U.S. House Committee on Science, Space, and Technology"
+
+- title: "From Concept to Manufacturing: Evaluating Vision-Language Models for Engineering Design"
+  url: https://doi.org/10.1007/s10462-025-11290-y
+  industry: true
+  authors: "Cyril Picard*, Kristen M. Edwards*, Anna C. Doris, Brandon Man, Giorgio Giannone, Md Ferdous Alam, Faez Ahmed"
+  venue: "Artificial Intelligence Review"
+  journal: true
+  details: "vol. 58, no. 9, art. 288"
+  year: 2025
+  type: paper
+  links:
+    - {label: arXiv, url: "https://arxiv.org/abs/2311.12668"}
+    - {label: Project, url: "https://decode.mit.edu/projects/vlms4design/"}
+
+- title: "AI Judges in Design: Statistical Perspectives on Achieving Human Expert Equivalence With Vision-Language Models"
+  url: https://doi.org/10.1115/DETC2025-169508
+  authors: "Kristen M. Edwards, Farnaz Tehranchi, Scarlett R. Miller, Faez Ahmed"
+  venue: "ASME IDETC-CIE"
+  year: 2025
+  type: paper
+
+- title: "Sketch2Prototype: Rapid Conceptual Design Exploration and Prototyping with Generative AI"
+  url: https://doi.org/10.1017/pds.2024.201
+  authors: "Kristen M. Edwards*, Brandon Man*, Faez Ahmed"
+  venue: "Proceedings of the Design Society"
+  journal: true
+  details: "DESIGN 2024, vol. 4, pp. 1989–1998"
+  year: 2024
+  type: paper
+  links:
+    - {label: arXiv, url: "https://arxiv.org/abs/2405.12985"}
+
+- title: "ADVISE: Accelerating the Creation of Evidence Syntheses for Global Development Using Natural Language Processing-Supported Human-Artificial Intelligence Collaboration"
+  url: https://doi.org/10.1115/1.4064245
+  authors: "Kristen M. Edwards*, Binyang Song*, Jaron Porciello, Mark Engelbert, Carolyn Huang, Faez Ahmed"
+  venue: "Journal of Mechanical Design"
+  journal: true
+  details: "vol. 146, no. 5, 051404"
+  year: 2024
+  type: paper
+
+- title: "Artificial Intelligence in Food and Nutrition Evidence: The Challenges and Opportunities"
+  url: https://doi.org/10.1093/pnasnexus/pgae461
+  authors: "Regan L. Bailey, Amanda J. MacFarlane, Martha S. Field, Ilias Tagkopoulos, Sergio E. Baranzini, Kristen M. Edwards, et al."
+  venue: "PNAS Nexus"
+  journal: true
+  details: "vol. 3, no. 12"
+  year: 2024
+  type: paper
+
+- title: "AI-Accelerated Design of Evidence Synthesis for Global Development"
+  url: https://doi.org/10.1115/DETC2023-116962
+  authors: "Kristen M. Edwards, Binyang Song, Jaron Porciello, Mark Engelbert, Carolyn Huang, Faez Ahmed"
+  venue: "ASME IDETC-CIE"
+  year: 2023
+  type: paper
+  links:
+    - {label: arXiv, url: "https://arxiv.org/abs/2305.01145"}
+
+- title: "If a Picture Is Worth 1000 Words, Is a Word Worth 1000 Features for Design Metric Estimation?"
+  url: https://doi.org/10.1115/1.4053130
+  authors: "Kristen M. Edwards, Aoran Peng, Scarlett R. Miller, Faez Ahmed"
+  venue: "Journal of Mechanical Design"
+  journal: true
+  details: "vol. 144, no. 4"
+  year: 2022
+  type: paper
+  note: "Conference version nominated for Best Paper, ASME IDETC 2021 (Design Theory and Methodology)"
+  links:
+    - {label: Conference version, url: "https://doi.org/10.1115/DETC2021-70158"}
+    - {label: Code, url: "https://github.com/kedwar98/nlp-design-eval"}
+    - {label: Dataset, url: "https://sites.psu.edu/creativitymetrics/2018/07/18/milkfrother/"}
+
+- title: "Fully 3D-Printed Soft Robots with Integrated Fluidic Circuitry"
+  url: https://www.science.org/doi/10.1126/sciadv.abe5257
+  authors: "Joshua D. Hubbard, Ruben Acevedo, Kristen M. Edwards, Abdullah T. Alsharhan, Ziteng Wen, Jennifer Landry, Kejin Wang, Saul Schaffer, Ryan D. Sochol"
+  venue: "Science Advances"
+  journal: true
+  details: "vol. 7, no. 29"
+  year: 2021
+  type: paper
+
+- title: "Design Form and Function Prediction From a Single Image"
+  url: https://doi.org/10.1115/DETC2021-71853
+  authors: "Kristen M. Edwards, Vaishnavi Addala, Faez Ahmed"
+  venue: "ASME IDETC-CIE"
+  year: 2021
+  type: paper
+  links:
+    - {label: Project, url: "https://decode.mit.edu/projects/formfunction/"}
+    - {label: Code, url: "https://github.com/kedwar98/design-translation"}
+
+- title: "Agriculture-led Growth in Low- and Middle-income Countries: An Evidence Gap Map"
+  url: https://doi.org/10.23846/EGM026
+  authors: "Mark Engelbert, Zafeer Ravat, Katherine Quant, Maciej Respekta, Fiona Kastel, Carolyn Huang, Dan Frey, Faez Ahmed, Binyang Song, Kristen Marie Edwards, Jaron Porciello, Birte Snilstveit"
+  venue: "3ie Evidence Gap Map Report 26"
+  year: 2023
+  type: report
+
+- title: "Addressing the Systemic Causes of Malnutrition: The Nutrition-Sensitive Agriculture Evidence Gap Map"
+  url: https://doi.org/10.23846/EGM024
+  authors: "Charlotte Lane, Ingunn Storhaug, Veronika Tree, Diana Cordova-Arauz, Carolyn Huang, Daniel Frey, Faez Ahmed, Binyang Song, Kristen Marie Edwards, Jaron Porciello, John Eyers, Birte Snilstveit"
+  venue: "3ie Evidence Gap Map Report 24"
+  year: 2023
+  type: report
+
+- title: "Strengthening Resilience Against Shocks, Stressors and Recurring Crises in Low- and Middle-Income Countries: An Evidence Gap Map"
+  url: https://doi.org/10.23846/EGM023
+  authors: "Miriam Berretta, Sanghwa Lee, Meital Kupfer, Carolyn Huang, Will Ridlehoover, Daniel Frey, Faez Ahmed, Binyang Song, Kristen Marie Edwards, Jaron Porciello, John Eyers, Birte Snilstveit"
+  venue: "3ie Evidence Gap Map Report 23"
+  year: 2023
+  type: report
+
+- title: "Mapping Water, Sanitation and Hygiene Achievements to Prosperity, Stability, and Resilience Outcomes"
+  url: https://doi.org/10.23846/EGM018
+  authors: "Sridevi Prasad, Heather van Buskirk, Carolyn Huang, John Eyers, Daniel Frey, Faez Ahmed, Binyang Song, Kristen Marie Edwards, Jaron Porciello, Birte Snilstveit"
+  venue: "3ie Evidence Gap Map Report 18"
+  year: 2023
+  type: report
+
+- title: "Accelerating the Design Process Through Natural Language Processing-based Idea Filtering"
+  url: https://dspace.mit.edu/handle/1721.1/147338
+  authors: "Kristen M. Edwards"
+  venue: "Master's thesis, MIT"
+  year: 2022
+  type: thesis

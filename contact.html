@@ -1,0 +1,8 @@
+---
+layout: default
+title: Contact
+heading: Contact
+permalink: /contact/
+description: Email and profile links for Kristen M. Edwards.
+---
+<section class="wrap contact"><p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p><ul class="mono"><li><a href="{{ site.scholar | escape }}">Google Scholar</a></li><li><a href="{{ site.linkedin }}">LinkedIn</a></li>{% if site.cv and site.cv != "" %}<li><a href="{{ site.cv | relative_url }}">CV</a></li>{% endif %}</ul></section>
