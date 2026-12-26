@@ -1,7 +1,6 @@
 # Research projects shown on the Research page, grouped by area.
 # featured: true also shows the project on the home page (the first three are used).
-# figure files go in assets/img/figures/. layout: wide gives the figure the full width. zoom: true adds a full-size link.
-# home_wide: true gives the figure the full width on the home page too.
+# figure files go in assets/img/figures/. zoom: true shows the figure larger and adds a full-size link.
 
 - area: Agentic AI in Engineering and Manufacturing
   id: agentic-ai
@@ -19,8 +18,6 @@
       alt: "Overview of the study in three parts. Inputs: 33 interviews across 28 companies, grouped as large enterprises, small and medium firms, AI developers, and CAD, CAM and CAE vendors. Tasks for agentic AI: from assistive, well-defined tasks through process orchestration to autonomous high-stakes tasks, with technical and organizational barriers to adoption. Requirements: human-in-the-loop, explainability and verification, security and privacy, and tool integration with physical reasoning."
       caption: "Overview of the study: the groups interviewed, the task landscape, barriers to adoption and core requirements."
       zoom: true
-      layout: wide
-      home_wide: true
       featured: true
       order: 3
 
@@ -39,7 +36,7 @@
       height: 497
       alt: "Workflow in which expert-rated designs and a query design are given to a vision-language model, which returns a rating"
       caption: "The in-context learning workflow used to develop the AI judges."
-      layout: wide
+      zoom: true
 
 - area: Multimodal AI for Engineering Design
   id: multimodal-ai
@@ -88,7 +85,7 @@
       height: 777
       alt: "One phone-stand sketch leads to a text description, three generated images and three 3D-printed prototypes"
       caption: "One sketch, three fabricated looks-like prototypes."
-      layout: wide
+      zoom: true
       featured: true
       order: 2
 

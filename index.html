@@ -13,7 +13,7 @@ layout: default
 
 <section class="wrap"><div class="head"><h2>Selected research</h2><a class="mono" href="{{ '/research/' | relative_url }}">All research</a></div>
 {%- assign n = 0 %}
-{%- for k in (1..3) %}{% for a in site.data.projects %}{% for p in a.projects %}{% if p.featured and p.order == k %}{% assign n = n | plus: 1 %}{% assign c = "w" | append: n %}{% if p.home_wide %}{% assign c = "wide after-work" %}{% endif %}
+{%- for k in (1..3) %}{% for a in site.data.projects %}{% for p in a.projects %}{% if p.featured and p.order == k %}{% assign n = n | plus: 1 %}{% assign c = "w" | append: n %}
 {% include project.html project=p class=c %}
 {%- endif %}{% endfor %}{% endfor %}{% endfor %}
 </section>
